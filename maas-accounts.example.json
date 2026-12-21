@@ -1,0 +1,9 @@
+{
+  "active": "my-account",
+  "accounts": [
+    {
+      "label": "my-account",
+      "key": "sk-your-maas-api-key"
+    }
+  ]
+}

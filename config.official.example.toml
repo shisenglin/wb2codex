@@ -1,0 +1,5 @@
+# 官方 Codex 配置的最小示例（不使用桥接器时）
+#
+# 一般情况下不需要手工编辑：Codex 桌面端会维护自己的 config.toml。
+# 本文件只用于说明“官方模式”下不包含 wb2codex provider。
+model = "gpt-6-luna"

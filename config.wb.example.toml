@@ -1,0 +1,18 @@
+# wb2codex 的最小 Codex 配置示例
+#
+# 推荐做法：先让 Codex 桌面端生成 %USERPROFILE%\.codex\config.toml，
+# 再运行 switch-codex-config.ps1 -Mode wb（自动添加下面的内容，无需手改路径）。
+#
+# 如果要手工使用本文件：复制为 %USERPROFILE%\.codex\config.toml，
+# 并把 <YOUR_USER> 换成你的 Windows 用户名。
+model = "g/deepseek-v4.1-flash"
+model_provider = "wb2codex"
+model_catalog_json = "C:\\Users\\<YOUR_USER>\\.codex\\wb-model-catalog.json"
+model_reasoning_effort = "high"
+
+[model_providers.wb2codex]
+name = "WorkBuddy (local bridge)"
+base_url = "http://127.0.0.1:8787/v1"
+experimental_bearer_token = "workbuddy-local"
+wire_api = "responses"
+requires_openai_auth = false

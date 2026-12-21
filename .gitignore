@@ -1,0 +1,29 @@
+# Local credentials and runtime state (never commit)
+maas-accounts.json
+.credentials.yaml
+auth.json
+wb-model-catalog.json
+.wb2codex-state.json
+
+# Logs and debug output
+*.log
+_debug-*.json
+debug/
+
+# Local databases / snapshots
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Backups created by config switching
+*.bak
+*.bak-*
+
+# Node / editors / OS
+node_modules/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
