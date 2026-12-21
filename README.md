@@ -21,6 +21,7 @@ A local Windows bridge that exposes WorkBuddy (Global/CN), Ant Digital MaaS, and
 - [已知限制](#已知限制)
 - [隐私与安全](#隐私与安全)
 - [免责声明](#免责声明)
+- [更新日志](#更新日志)
 - [许可证](#许可证)
 - [致谢](#致谢)
 
@@ -244,6 +245,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File maas-key.ps1 use -Label "my-
 | `config.wb.example.toml` | 桥接模式配置示例 |
 | `config.official.example.toml` | 官方模式配置示例 |
 | `maas-accounts.example.json` | 蚂蚁数科账号池示例（不含真实 Key） |
+| `CHANGELOG.md` | 版本更新日志 |
 
 ---
 
@@ -281,6 +283,12 @@ powershell -NoProfile -ExecutionPolicy Bypass -File maas-key.ps1 use -Label "my-
 
 ---
 
+## 更新日志
+
+版本变更记录见 [CHANGELOG.md](CHANGELOG.md)。
+
+---
+
 ## 许可证
 
 本项目使用 MIT 许可证，详见 [LICENSE](LICENSE)。
@@ -301,4 +309,4 @@ wb2codex is a local Windows bridge that exposes WorkBuddy (Global/CN), Ant Digit
 
 Requirements: Windows 10/11, Node.js (tested on 24.21.0), OpenAI Codex Desktop, WorkBuddy credentials in the vault format described above, and optionally an Ant Digital MaaS API key.
 
-It is an unofficial personal project, not affiliated with WorkBuddy, Tencent, OpenAI, GitHub, or Ant Digital. Use at your own risk. Licensed under MIT.
+It is an unofficial personal project, not affiliated with WorkBuddy, Tencent, OpenAI, GitHub, or Ant Digital. Use at your own risk. Version history: see [CHANGELOG.md](CHANGELOG.md). Licensed under MIT.
